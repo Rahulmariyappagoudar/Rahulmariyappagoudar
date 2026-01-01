@@ -1,15 +1,12 @@
 <h1 align="center">Rahulgouda!</h1>
 
 <h3 align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Arial&size=25&duration=2000&color=A4C639&center=true&vCenter=true&width=300&height=40&lines=Ai+Developer!;Aiml+Undergraduate">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Arial&size=25&duration=2000&color=A4C639&center=true&vCenter=true&width=300&height=40&lines=Ai+Developer!;Aiml+graduate">
 </h3>
 
 ---
 
-<h2 align="center">God's Plan, Baby...! ✨</h2>
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Arial&size=30&duration=2000&color=FFA500&center=true&vCenter=true&width=350&height=50&lines=🚩+Shree+Ram+🚩;🚩+Jai+Hanuman+🚩" alt="Shree Ram & Hanuman"/>
-</p>
+<h2 align="center">God's Plan✨</h2>
 
 ---
 
