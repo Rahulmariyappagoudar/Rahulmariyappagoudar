@@ -15,6 +15,11 @@
 </p>
 
 <p align="center">
-  <a href="mailto:rahul.k.mariyappagoudar@gmail.com">Email</a> •
-  <a href="https://www.linkedin.com/in/rahulm14052003/">LinkedIn</a>
+  <a href="mailto:rahul.k.mariyappagoudar@gmail.com">
+    <img src="https://img.icons8.com/fluency/48/gmail.png" width="36" alt="Gmail" />
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/rahulm14052003/">
+    <img src="https://img.icons8.com/fluency/48/linkedin.png" width="36" alt="LinkedIn" />
+  </a>
 </p>
