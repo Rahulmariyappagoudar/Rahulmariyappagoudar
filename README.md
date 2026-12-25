@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <img src="YOUR_IMAGE_OR_GIF_URL_HERE" width="85%" alt="Banner" />
+  <img src="/img.png" width="85%" alt="Banner" />
 </p>
 
 <p align="center">
